@@ -11,3 +11,5 @@ The firmware is designed to be infinitely expandable (until you hit the arduino 
 utilizing manually coded commands within a switch statement, and another switch statement for displays on the 0.91 oled.
 Not too many of the files have been uploaded to this project, but I plan to update this when I remember and have the spare time.
 At some point, I plan to develop a PCB for this project, which will minimize the profile of the tool further.
+
+The project utilizes standard Keyboard and EEPROM libraries within the Arduino IDE, and also uses [u8g2](https://github.com/olikraus/u8g2) to drive the display.
